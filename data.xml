@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aptech>
+    <student xmlns:a="hasnain.org">
+        <a:Name>Hasnain</a:Name>
+        <a:age>17</a:age>
+        <a:id>1678</a:id>
+        <a:Favourite>Buggati</a:Favourite>
+    </student>
+        <student>
+        <Name>Hasnain</Name>
+        <age>17</age>
+        <id>1678</id>
+        <Favourite>Buggati</Favourite>
+    </student>
+        <student>
+        <Name>Hasnain</Name>
+        <age>17</age>
+        <id>1678</id>
+        <Favourite>Buggati</Favourite>
+    </student>
+        <student>
+        <Name>Hasnain</Name>
+        <age>17</age>
+        <id>1678</id>
+        <Favourite>Buggati</Favourite>
+    </student>
+        <student>
+        <Name>Hasnain</Name>
+        <age>17</age>
+        <id>1678</id>
+        <Favourite>Buggati</Favourite>
+    </student>
+</aptech>
